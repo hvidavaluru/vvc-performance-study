@@ -1,0 +1,10 @@
+# large or regenerable data — not stored in the repository
+*.yuv
+*.bin
+*.mp4
+04_Experiments/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+~$*

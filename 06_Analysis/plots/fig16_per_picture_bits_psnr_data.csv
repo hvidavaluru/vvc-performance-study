@@ -1,0 +1,6 @@
+run_id,configuration,target_bitrate,log_directory
+ducks360p50_AI_tbr2000k_f500,AI,2000000.0,~/VVC_Project/VVC_Final_Project/04_Experiments/AI/ducks360p50_AI_tbr2000k_f500
+ducks360p50_LDP_tbr2000k_f500,LDP,2000000.0,~/VVC_Project/VVC_Final_Project/04_Experiments/LDP/ducks360p50_LDP_tbr2000k_f500
+ducks360p50_LDB_tbr2000k_f500,LDB,2000000.0,~/VVC_Project/VVC_Final_Project/04_Experiments/LDB/ducks360p50_LDB_tbr2000k_f500
+ducks360p50_RA_GOP16_tbr2000k_f500,RA_GOP16,2000000.0,~/VVC_Project/VVC_Final_Project/04_Experiments/RA_GOP16/ducks360p50_RA_GOP16_tbr2000k_f500
+ducks360p50_RA_GOP32_tbr2000k_f500,RA_GOP32,2000000.0,~/VVC_Project/VVC_Final_Project/04_Experiments/RA_GOP32/ducks360p50_RA_GOP32_tbr2000k_f500

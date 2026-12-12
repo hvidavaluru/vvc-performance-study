@@ -1,0 +1,37 @@
+configuration,run_id,nal_type,vcl,description,count,bytes,pct_bytes,temporal_ids
+AI,ducks360p50_AI_tbr2000k_f500,CRA_NUT,True,clean random access (IRAP),499,2444308,96.7081435879581,0
+AI,ducks360p50_AI_tbr2000k_f500,IDR_N_LP,True,"IDR, no leading pictures",1,5002,0.19790228327484363,0
+AI,ducks360p50_AI_tbr2000k_f500,PPS_NUT,False,picture parameter set,500,9000,0.356081677223829,0
+AI,ducks360p50_AI_tbr2000k_f500,PREFIX_APS_NUT,False,adaptation parameter set (ALF/LMCS/scaling),1000,23697,0.9375630561303417,0
+AI,ducks360p50_AI_tbr2000k_f500,SPS_NUT,False,sequence parameter set,500,18000,0.712163354447658,0
+AI,ducks360p50_AI_tbr2000k_f500,SUFFIX_SEI_NUT,False,suffix SEI (decoded picture hash),500,27503,1.0881460409652188,0
+LDP,ducks360p50_LDP_tbr2000k_f500,IDR_N_LP,True,"IDR, no leading pictures",1,47851,1.8931337454225496,0
+LDP,ducks360p50_LDP_tbr2000k_f500,PPS_NUT,False,picture parameter set,1,16,0.0006330095489490459,0
+LDP,ducks360p50_LDP_tbr2000k_f500,PREFIX_APS_NUT,False,adaptation parameter set (ALF/LMCS/scaling),139,3680,0.14559219625828054,0
+LDP,ducks360p50_LDP_tbr2000k_f500,SPS_NUT,False,sequence parameter set,1,114,0.004510193036261952,0
+LDP,ducks360p50_LDP_tbr2000k_f500,SUFFIX_SEI_NUT,False,suffix SEI (decoded picture hash),500,27513,1.0884994825146936,0
+LDP,ducks360p50_LDP_tbr2000k_f500,TRAIL_NUT,True,trailing picture,499,2448434,96.86763137321927,0
+LDB,ducks360p50_LDB_tbr2000k_f500,IDR_N_LP,True,"IDR, no leading pictures",1,47851,1.8923064815975557,0
+LDB,ducks360p50_LDB_tbr2000k_f500,PPS_NUT,False,picture parameter set,1,16,0.0006327329356870472,0
+LDB,ducks360p50_LDB_tbr2000k_f500,PREFIX_APS_NUT,False,adaptation parameter set (ALF/LMCS/scaling),261,7000,0.27682065936308314,0
+LDB,ducks360p50_LDB_tbr2000k_f500,SPS_NUT,False,sequence parameter set,1,156,0.00616914612294871,0
+LDB,ducks360p50_LDB_tbr2000k_f500,SUFFIX_SEI_NUT,False,suffix SEI (decoded picture hash),500,27510,1.0879051912969167,0
+LDB,ducks360p50_LDB_tbr2000k_f500,TRAIL_NUT,True,trailing picture,499,2446180,96.7361657886838,0
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,CRA_NUT,True,clean random access (IRAP),7,253690,9.995673755456073,0
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,IDR_N_LP,True,"IDR, no leading pictures",1,43196,1.7019713963525582,0
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,PPS_NUT,False,picture parameter set,8,128,0.005043345187821267,0
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,PREFIX_APS_NUT,False,adaptation parameter set (ALF/LMCS/scaling),141,4561,0.1797085734504125,0 1 2 3 4
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,RASL_NUT,True,random-access skipped leading,105,331106,13.045951966865221,1 2 3 4
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,SPS_NUT,False,sequence parameter set,8,1008,0.03971634335409248,0
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,STSA_NUT,True,step-wise temporal sub-layer access,347,862206,33.97189438289549,1 2 3 4
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,SUFFIX_SEI_NUT,False,suffix SEI (decoded picture hash),500,27511,1.0839646051730538,0 1 2 3 4
+RA_GOP16,ducks360p50_RA_GOP16_tbr2000k_f500,TRAIL_NUT,True,trailing picture,40,1014592,39.976075631265275,0 1
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,CRA_NUT,True,clean random access (IRAP),7,270359,10.674700755081123,0
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,IDR_N_LP,True,"IDR, no leading pictures",1,43196,1.705526258850211,0
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,PPS_NUT,False,picture parameter set,8,128,0.005053879089101467,0
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,PREFIX_APS_NUT,False,adaptation parameter set (ALF/LMCS/scaling),178,5624,0.22205481247739572,0 1 2 3 4 5
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,RASL_NUT,True,random-access skipped leading,217,831708,32.83868491748753,1 2 3 4 5
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,SPS_NUT,False,sequence parameter set,8,2048,0.08086206542562348,0
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,STSA_NUT,True,step-wise temporal sub-layer access,181,586620,23.16176993163049,1 2 3 4 5
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,SUFFIX_SEI_NUT,False,suffix SEI (decoded picture hash),500,27507,1.0860707195618287,0 1 2 3 4 5
+RA_GOP32,ducks360p50_RA_GOP32_tbr2000k_f500,TRAIL_NUT,True,trailing picture,94,765518,30.2252766603967,0 1 2 3 4 5
